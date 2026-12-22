@@ -1039,6 +1039,8 @@ const WHATS_NEW = {
     "🇫🇮 Finland: a working group reported Dec 21 and the question of a national age limit passes to the next government; card moved to Stalled.",
     "🇯🇵 Japan: a government expert panel's draft report recommends mandatory age checks for social media and online games, without a blanket age limit.",
     "🇺🇸 California: Judge Davila heard the motions to block AB 1709 on Dec 17; no ruling found as of Dec 22.",
+    "🇺🇸 New cards: South Carolina's SHASM Act (H.4591), California's AB 56 warning labels and New York's S4505 warning labels, all scheduled for Jan 1, 2027 and all challenged by NetChoice.",
+    "🇺🇸 Court dockets checked Dec 22: Indiana's injunction motion is fully briefed; Vermont's briefing runs past the law's Jan 1 start; California AB 1709 is under submission; New York SAFE for Kids case number and judge corrected.",
     "Audit, status corrections: Portugal moved from Passed to Pending (only a first vote has taken place); Chile updated to the under-14 text the Chamber passed on Nov 24; New Zealand's government bill lapsed when Parliament was dissolved.",
     "Audit, litigation: Vermont now shows NetChoice's Nov 24 lawsuit and a While-in-court note; updated notes for California AB 1709, Indiana, Nebraska, New York and South Carolina (hearing Jan 22); Virginia's 4th Circuit argument added.",
     "Audit, other updates: Poland (draft law UD492), Germany (cabinet key points of Oct 14), Denmark, Czechia, Slovenia, South Korea, Canada, Michigan, Ecuador and UAE (now linked to the official legal text).",
@@ -1244,11 +1246,27 @@ const POLICIES = [
     enforcement: "CA Attorney General or local public prosecutor (civil action only)",
     penalties: "Up to $50,000 per affected minor for a knowing violation; courts weigh platform size, severity and duration, and good-faith compliance efforts",
     litigation: "active", litigationLabel: "Active",
-    litigationDetail: "Meta, Google and TikTok each filed a federal lawsuit against Attorney General Rob Bonta in early November 2026 (reported filed Nov 4–5) in federal courts in San Francisco, Los Angeles and San Jose, asserting First Amendment and Section 230 preemption claims and seeking orders blocking enforcement. The Attorney General's office said it is reviewing the filings. California filed its opposition to the preliminary-injunction motions on Nov 23, 2026; Judge Edward J. Davila heard the preliminary-injunction motions on Dec 17, 2026; no ruling had been reported as of Dec 18, 2026, and none was found as of Dec 22, 2026.",
+    litigationDetail: "Meta, Google and TikTok each filed a federal lawsuit against Attorney General Rob Bonta in early November 2026 (reported filed Nov 4–5) in federal courts in San Francisco, Los Angeles and San Jose, asserting First Amendment and Section 230 preemption claims and seeking orders blocking enforcement. The Attorney General's office said it is reviewing the filings. California filed its opposition to the preliminary-injunction motions on Nov 23, 2026; Judge Edward J. Davila heard the Meta, Google and TikTok preliminary-injunction motions together on Dec 17, 2026 and took them under submission. The docket shows no ruling as of Dec 22, 2026.",
     inEffect: true,
-    inEffectNote: "Scheduled to take effect Jan 1, 2027. Judge Davila heard the companies' preliminary-injunction motions on Dec 17, 2026; no ruling and no order blocking the law found as of Dec 22, 2026.",
+    inEffectNote: "Scheduled to take effect Jan 1, 2027. Judge Davila took the companies' preliminary-injunction motions under submission on Dec 17, 2026; the docket shows no ruling as of Dec 22, 2026.",
     notes: "Authored by Asm. Josh Lowenthal (D) with Assembly co-leads including Alvarez, Bauer-Kahan, Bonta, Hoover, Muratsuchi, Patterson and Wicks; principal coauthor Sen. Henry Stern (D). Assembly concurred in Senate amendments Aug 31, 2026 (78–0); approved by Gov. Gavin Newsom and chaptered Sept 10, 2026 (Chapter 183, Statutes of 2026). Adds Chapter 22.9 (from § 22682) to the Business and Professions Code. Builds on SB 976 (separate entry), which restricts addictive feeds for minors absent parental consent; AB 1709 instead sets a flat under-16 prohibition on addictive features. The Attorney General may adopt implementing regulations, including to adjust the definition of 'covered platform'.",
     primary: { title: "California Legislative Info — AB 1709 (Chapter 183, Statutes of 2026)", url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1709", host: "leginfo.legislature.ca.gov" }
+  },
+  {
+    country: "🇺🇸 US — California", region: "Americas",
+    initiative: "AB 56 — Social Media Warning Law",
+    summary: "Requires covered platforms (as defined in SB 976's addictive-feed provisions) to show a Surgeon General-based mental health warning each day: at first access (at least 10 seconds unless dismissed, 25% of the screen), then after three hours of cumulative use and hourly after that (at least 30 seconds, not dismissible, 75% of the screen). The warning is not required for users the platform has reasonably determined are over 17.",
+    minAge: null, regType: "design-rules", regTypeLabel: "Design rules",
+    status: "passed", statusLabel: "Passed",
+    year: "2025 (signed Oct 13, 2025; operative Jan 1, 2027)", yearSort: 2025,
+    enforcement: "CA Attorney General",
+    penalties: "Not specified in the chapter; no private right of action",
+    litigation: "active", litigationLabel: "Active",
+    litigationDetail: "NetChoice v. Bonta, No. 2:26-cv-12370 (C.D. Cal., Judge George H. Wu) — filed Oct 22, 2026 on First Amendment compelled-speech grounds; preliminary-injunction motion filed Nov 4, 2026. A Dec 11, 2026 tentative ruling, which the court described as 'at best, very tentative', would deny the motion. After argument on Dec 14 the court took the motion under submission and continued it to Dec 21, 2026. No outcome from that date appears on the docket as of Dec 22, 2026.",
+    inEffect: true,
+    inEffectNote: "Scheduled to become operative Jan 1, 2027. The motion for a preliminary injunction is under submission; the docket shows no order blocking the law as of Dec 22, 2026.",
+    notes: "Authored by Asm. Rebecca Bauer-Kahan (D) and sponsored by Attorney General Rob Bonta. Approved Oct 13, 2025 (Chapter 671, Statutes of 2025); adds Chapter 25 (§§ 28000–28002) to Division 20 of the Health and Safety Code. Excludes services whose primary function is commerce, cloud storage, email, direct messaging or internal organizational communication.",
+    primary: { title: "AB 56 — Social media: warning labels (Chapter 671, Statutes of 2025) — California Legislative Information", url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB56", host: "leginfo.legislature.ca.gov" }
   },
   {
     country: "🇺🇸 US — Nebraska", region: "Americas",
@@ -1352,9 +1370,9 @@ const POLICIES = [
     enforcement: "IN Attorney General",
     penalties: "Enforced as a deceptive act",
     litigation: "active", litigationLabel: "Active",
-    litigationDetail: "NetChoice v. Rokita, No. 1:26-cv-02500 (S.D. Ind., Indianapolis Division) — filed Nov 18, 2026, challenging the social media provisions on First Amendment grounds and seeking an injunction before the Jan 1, 2027 effective date. The case is before Judge James R. Sweeney II. The complaint requests preliminary and permanent injunctions; no separate preliminary-injunction motion was on the docket as of Nov 20, 2026 (reported), and no ruling was found as of Dec 22, 2026.",
+    litigationDetail: "NetChoice v. Rokita, No. 1:26-cv-02500 (S.D. Ind., Indianapolis Division) — filed Nov 18, 2026, challenging the social media provisions on First Amendment grounds and seeking an injunction before the Jan 1, 2027 effective date. The case is before Judge James R. Sweeney II. NetChoice moved for a preliminary injunction on Nov 27, 2026; the state filed its opposition on Dec 14 and NetChoice its reply on Dec 21. The docket shows no ruling as of Dec 21, 2026.",
     inEffect: true,
-    inEffectNote: "No ruling found as of Dec 22, 2026 on NetChoice's challenge (filed Nov 18, 2026); the social media provisions are scheduled to take effect Jan 1, 2027 unless a court blocks them.",
+    inEffectNote: "Scheduled to take effect Jan 1, 2027. NetChoice's preliminary-injunction motion was fully briefed on Dec 21, 2026; the docket shows no ruling as of that date.",
     notes: "House Enrolled Act 1408 ('Education matters') was signed by Gov. Mike Braun on March 4, 2026 (Public Law 100); the social media provisions were added to the education bill and take effect Jan 1, 2027. Reported votes: House 93–0, Senate 49–1. Provision details above are as described in reporting and the NetChoice complaint; the enrolled text has not been reviewed in full by this tracker.",
     primary: { title: "HEA 1408 (2026), Public Law 100 — Indiana General Assembly", url: "https://iga.in.gov/legislative/2026/bills/house/1408/details", host: "iga.in.gov" }
   },
@@ -1366,9 +1384,9 @@ const POLICIES = [
     status: "passed", statusLabel: "Passed",
     year: "2026 (signed Dec 17; social media provisions from Jan 1, 2028)", yearSort: 2026,
     enforcement: "MA Attorney General",
-    penalties: "tbd",
+    penalties: "Up to $5,000 per non-compliant account; up to $1 million per day for reporting violations",
     litigation: "none", litigationLabel: "None", litigationDetail: "",
-    notes: "April 8, 2026: the House passed the bill 129–25. The House text sets Oct 1, 2026 as the date for terminating under-14 accounts, but that date applies only if the bill is enacted. The Senate passed a school-cellphone bill in 2025 without the social media provisions; the bill has gone back to the Senate. The Senate passed its own bill (S 3175) in July 2026, which did not include an under-14 ban and instead required default settings for minors that disable addictive features; a conference committee was appointed. Dec 1, 2026: conference co-chairs Sen. Brendan Crighton and Rep. Alice Peisch announced a preliminary agreement. Dec 9, 2026: the conference report (S 3315) was released. As reported, it requires public schools to prohibit student cellphone use throughout the school day, with DESE setting a statewide standard; bars accounts for under-14s on platforms with addictive feeds or features (such as push notifications, autoplay or infinite scroll) where at least 10% of daily minor users average an hour or more per day, excluding interactive gaming platforms; requires account creators to attest that they are at least 14, with platforms able to rely on that attestation unless they have actual knowledge a user is younger and no obligation under that provision to collect further information (the House bill had required age verification); and sets default safety settings for under-18s. Dec 10, 2026: the Senate and House approved the conference report (reported as unanimous in both chambers) and sent it to Gov. Maura Healey. As reported, platforms must require account holders to confirm they are 14 or older; the Attorney General is to provide multiple age-verification methods, including at least one that does not rely on government ID or biometric data, and data collected may be used only for age verification and must then be deleted; school districts must ban phones during the school day from the 2027–28 school year, and the social media provisions take effect in 2028. Dec 14, 2026: Healey told reporters she will sign the bill this week. Dec 17, 2026: Healey signed the bill. The social media provisions apply from Jan 1, 2028 (reported). No lawsuit found as of Dec 22, 2026.",
+    notes: "April 8, 2026: the House passed the bill 129–25. The House text sets Oct 1, 2026 as the date for terminating under-14 accounts, but that date applies only if the bill is enacted. The Senate passed a school-cellphone bill in 2025 without the social media provisions; the bill has gone back to the Senate. The Senate passed its own bill (S 3175) in July 2026, which did not include an under-14 ban and instead required default settings for minors that disable addictive features; a conference committee was appointed. Dec 1, 2026: conference co-chairs Sen. Brendan Crighton and Rep. Alice Peisch announced a preliminary agreement. Dec 9, 2026: the conference report (S 3315) was released. As reported, it requires public schools to prohibit student cellphone use throughout the school day, with DESE setting a statewide standard; bars accounts for under-14s on platforms with addictive feeds or features (such as push notifications, autoplay or infinite scroll) where at least 10% of daily minor users average an hour or more per day, excluding interactive gaming platforms; requires account creators to attest that they are at least 14, with platforms able to rely on that attestation unless they have actual knowledge a user is younger and no obligation under that provision to collect further information (the House bill had required age verification); and sets default safety settings for under-18s. Dec 10, 2026: the Senate and House approved the conference report (reported as unanimous in both chambers) and sent it to Gov. Maura Healey. As reported, platforms must require account holders to confirm they are 14 or older; the Attorney General is to provide multiple age-verification methods, including at least one that does not rely on government ID or biometric data, and data collected may be used only for age verification and must then be deleted; school districts must ban phones during the school day from the 2027–28 school year, and the social media provisions take effect in 2028. Dec 14, 2026: Healey told reporters she will sign the bill this week. Dec 17, 2026: Healey signed the bill. Section 10 of the act sets Jan 1, 2028 as the effective date of the social media chapter (Chapter 93M). Under the enacted text, account creators attest that they are at least 14, platforms use commercially reasonable methods to identify minors, and default settings for minors and users of undetermined age disable addictive feeds, autoplay, infinite scroll and overnight notifications. No lawsuit found as of Dec 22, 2026.",
     primary: { title: "Bill S.3315 — An Act to promote student learning and mental health — Massachusetts Legislature", url: "https://malegislature.gov/Bills/194/S3315", host: "malegislature.gov" }
   },
   {
@@ -1412,11 +1430,27 @@ const POLICIES = [
     enforcement: "NY Attorney General",
     penalties: "Up to $5,000 per violation",
     litigation: "active", litigationLabel: "Active",
-    litigationDetail: "NetChoice v. James (S.D.N.Y.) — NetChoice filed a First Amendment challenge on Nov 23, 2026, arguing the personalized-feed restrictions and the age-assurance and parental-consent requirements override platforms' editorial choices; it asks the court to declare the law unconstitutional and block it before it takes effect. The case (No. 26-cv-9983) is before Judge Arun Subramanian; under a Nov 24, 2026 order, the state's opposition to the preliminary-injunction motion was due Dec 7 and NetChoice's reply Dec 14, with argument later that week if needed. No ruling found as of Dec 22, 2026.",
+    litigationDetail: "NetChoice v. James (S.D.N.Y.) — NetChoice filed a First Amendment challenge on Nov 23, 2026, arguing the personalized-feed restrictions and the age-assurance and parental-consent requirements override platforms' editorial choices; it asks the court to declare the law unconstitutional and block it before it takes effect. The case (No. 1:26-cv-10296) is before Judge Edgardo Ramos. The docket shows no preliminary-injunction motion as of Dec 22, 2026. Correction (Dec 22, 2026): an earlier update the same day attached the docket number, judge and schedule of NetChoice's separate warning-label case to this card.",
     inEffect: true,
-    inEffectNote: "Not yet in force: the law is scheduled to take effect Jan 25, 2027. NetChoice's preliminary-injunction motion is pending; no court order blocking the law found as of Dec 22, 2026.",
-    notes: "Signed into law by Governor Hochul in June 2024 alongside the Child Data Protection Act (which is already in effect). The law authorized the AG's office to write implementing rules before the statute takes effect. OAG issued an advance notice of proposed rulemaking August 1, 2024, published proposed rules for comment September 15, 2025, and released final rules July 28, 2026 (publishing in the State Register July 29, 2026). Applies to 'Addictive Online Platforms' — platforms with user-generated content where users spend at least 20% of their time in algorithmic feeds. Final rules set age-assurance standards (platforms must offer at least one age-verification option that isn't a government ID; age-assurance data must be minimized and deleted/de-identified after use; annual accuracy testing required, results retained 10 years) and parental-consent mechanics (minors must affirmatively seek access to restricted features; platforms can't otherwise block general access for withholding consent). Law takes effect January 25, 2027 (180 days after final-rule publication). NetChoice has publicly criticized the final rules as unconstitutional, drawing on its prior wins against California's AADC and other state design-code laws, and filed suit on Nov 23, 2026 (see litigation). NetChoice separately sued on Nov 13, 2026 (S.D.N.Y.) over New York's social media warning-label law (S4505).",
+    inEffectNote: "Not yet in force: the law is scheduled to take effect Jan 25, 2027. The docket shows no order blocking it and no preliminary-injunction motion as of Dec 22, 2026.",
+    notes: "Signed into law by Governor Hochul in June 2024 alongside the Child Data Protection Act (which is already in effect). The law authorized the AG's office to write implementing rules before the statute takes effect. OAG issued an advance notice of proposed rulemaking August 1, 2024, published proposed rules for comment September 15, 2025, and released final rules July 28, 2026 (publishing in the State Register July 29, 2026). Applies to 'Addictive Online Platforms' — platforms with user-generated content where users spend at least 20% of their time in algorithmic feeds. Final rules set age-assurance standards (platforms must offer at least one age-verification option that isn't a government ID; age-assurance data must be minimized and deleted/de-identified after use; annual accuracy testing required, results retained 10 years) and parental-consent mechanics (minors must affirmatively seek access to restricted features; platforms can't otherwise block general access for withholding consent). Law takes effect January 25, 2027 (180 days after final-rule publication). NetChoice has publicly criticized the final rules as unconstitutional, drawing on its prior wins against California's AADC and other state design-code laws, and filed suit on Nov 23, 2026 (see litigation). NetChoice separately sued on Nov 13, 2026 (S.D.N.Y.) over New York's social media warning-label law (S4505) — see separate entry.",
     primary: { title: "NY AG — Final SAFE for Kids Act Rules (press release)", url: "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules", host: "ag.ny.gov" }
+  },
+  {
+    country: "🇺🇸 US — New York", region: "Americas",
+    initiative: "S4505 / A5346 — Warning labels for addictive feature platforms (as amended by S8827)",
+    summary: "Requires social media platforms that offer an addictive feed, autoplay or infinite scroll to show a Surgeon General-based mental health warning each day: at first access (at least 10 seconds, 25% of the screen), then after three hours of cumulative use and hourly after that (at least 30 seconds, 75% of the screen). Neither can be bypassed. The label is not required for users the platform has reasonably determined are over 17.",
+    minAge: null, regType: "design-rules", regTypeLabel: "Design rules",
+    status: "passed", statusLabel: "Passed",
+    year: "2025 (signed Dec 2025; amended Feb 2026; in force Jan 1, 2027)", yearSort: 2025,
+    enforcement: "NY Attorney General",
+    penalties: "Up to $5,000 per violation, plus injunction, restitution, disgorgement and damages",
+    litigation: "active", litigationLabel: "Active",
+    litigationDetail: "NetChoice v. James, No. 1:26-cv-09983 (S.D.N.Y., Judge Arun Subramanian) — filed Nov 13, 2026 on First Amendment compelled-speech grounds; preliminary-injunction motion filed Nov 23, 2026. The court set a briefing schedule on Nov 24 and granted an extension of time on Nov 25, 2026. No ruling found as of Dec 22, 2026.",
+    inEffect: true,
+    inEffectNote: "Scheduled to take effect Jan 1, 2027. NetChoice's preliminary-injunction motion is pending; no order blocking the law found as of Dec 22, 2026.",
+    notes: "Signed by Gov. Hochul in December 2025 subject to a chapter amendment, S8827, which replaced the original rulemaking-based start date with Jan 1, 2027 and wrote the warning text and display rules into statute (General Business Law §§ 1520–1526). The Attorney General may issue rules and must maintain a complaint website. Separate from the SAFE for Kids Act, which regulates feeds and notifications.",
+    primary: { title: "Governor Hochul Signs Legislation to Require Warning Labels on Social Media Platforms — Governor of New York (Dec 26, 2025)", url: "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-require-warning-labels-social-media-platforms", host: "governor.ny.gov" }
   },
   {
     country: "🇺🇸 US — Utah", region: "Americas",
@@ -1478,7 +1512,7 @@ const POLICIES = [
     enforcement: "tbd",
     penalties: "tbd",
     litigation: "none", litigationLabel: "None", litigationDetail: "",
-    notes: "SB 284 referred to Senate Finance, Insurance and Consumer Protection Committee May 6, 2025; companion HB 4429 referred to House Regulatory Reform Committee Sept. 18, 2025. Neither bill was reported out of committee as of mid-2026, and no later action was found as of Dec 22, 2026. A separate bill, SB 757 (age determination before personalized feeds for minors), passed the Senate 20–17 on Apr 29, 2026 and is before the House (reported). Bills not passed by the end of the 2025–2026 session on Dec 31, 2026 lapse. Device-level age-assurance approach, similar to Texas's app-store model.",
+    notes: "SB 284 referred to Senate Finance, Insurance and Consumer Protection Committee May 6, 2025; companion HB 4429 referred to House Regulatory Reform Committee Sept. 18, 2025. Neither bill was reported out of committee as of mid-2026, and no later action was found as of Dec 22, 2026. A separate bill, SB 757 (age determination before personalized feeds for minors), passed the Senate 20–17 on Apr 29, 2026 and was referred to the House Communications and Technology Committee, with no later action recorded. Both chambers are adjourned until Jan 13, 2027, so bills from the 2025–2026 session that have not passed will lapse. Device-level age-assurance approach, similar to Texas's app-store model.",
     primary: { title: "Senate Bill 284 of 2025 — full text (Michigan Legislature)", url: "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/pdf/2025-SIB-0284.pdf", host: "legislature.mi.gov" }
   },
   {
@@ -1995,15 +2029,15 @@ const POLICIES = [
     year: "2025 (in force Jan 1, 2027)", yearSort: 2025,
     enforcement: "Vermont AG + private right of action",
     penalties: "tbd",
-    litigation: "active", litigationLabel: "Active", litigationDetail: "NetChoice v. Clark, No. 2:26-cv-00444 (D. Vt., Judge Christina Reiss) — filed Nov 24, 2026, asserting First Amendment and Section 230 claims. NetChoice moved for a preliminary injunction on Dec 15, 2026 (reported). No hearing date or ruling found as of Dec 22, 2026.",
+    litigation: "active", litigationLabel: "Active", litigationDetail: "NetChoice v. Clark, No. 2:26-cv-00444 (D. Vt., Judge Christina Reiss) — filed Nov 24, 2026, asserting First Amendment and Section 230 claims. NetChoice moved for a preliminary injunction on Dec 15, 2026. Under a Dec 7, 2026 scheduling order agreed by the parties, the state has 60 days from service to respond and NetChoice 30 days to reply, so briefing runs past the law's Jan 1, 2027 effective date.",
     inEffect: true,
-    inEffectNote: "Scheduled to take effect Jan 1, 2027. NetChoice's preliminary-injunction motion is pending; no court order blocking the law found as of Dec 22, 2026.",
+    inEffectNote: "Scheduled to take effect Jan 1, 2027. No court order blocks it, and briefing on NetChoice's preliminary-injunction motion is scheduled to continue into 2027.",
     notes: "Signed by Governor Phil Scott on June 12, 2025; takes effect January 1, 2027. Vermont is the second US state (after California) to enact an AADC. The Attorney General's implementing rules were finalized on Dec 7, 2026 (reported). Correction (Dec 22, 2026): this card previously showed no litigation; NetChoice sued on Nov 24, 2026.",
     primary: { title: "S.69 — Vermont Legislature", url: "https://legislature.vermont.gov/bill/status/2026/S.69", host: "legislature.vermont.gov" }
   },
   {
     country: "🇺🇸 US — South Carolina", region: "Americas",
-    initiative: "Age-Appropriate Design Code (S.431)",
+    initiative: "Age-Appropriate Design Code (H.3431)",
     coverageTrigger: "Risk-based, no size floor",
     summary: "Modeled on the UK AADC and California AADC. Imposes a duty of care on covered platforms, requires annual independent third-party public audits of compliance, prohibits dark patterns and profiling of minors, bans targeted advertising to minors, mandates data minimization, and gives minors the ability to opt out of personalized recommendation systems. Narrow private right of action via the SC Unfair Trade Practices Act.",
     minAge: null, regType: "design-rules", regTypeLabel: "Design rules",
@@ -2012,11 +2046,28 @@ const POLICIES = [
     enforcement: "SC Attorney General + private right of action (via UTPA)",
     penalties: "tbd",
     litigation: "active", litigationLabel: "Active",
-    litigationDetail: "NetChoice filed suit February 9, 2026 (four days after enactment) on First and Fourteenth Amendment grounds, arguing the 'reasonable care' standard is a content-based speech restriction and that the law is preempted by Section 230 and COPPA. Gov. McMaster moved to intervene as a defendant February 13, 2026. A hearing on NetChoice's preliminary-injunction motion is set for Jan 22, 2027 before Chief Judge Sherri A. Lydon in Columbia (No. 3:26-cv-00543).",
+    litigationDetail: "NetChoice filed suit February 9, 2026 (four days after enactment) on First and Fourteenth Amendment grounds, arguing the 'reasonable care' standard is a content-based speech restriction and that the law is preempted by Section 230 and COPPA. Gov. McMaster moved to intervene as a defendant February 13, 2026. A hearing on NetChoice's preliminary-injunction motion is set for Jan 22, 2027 in Columbia, noticed before Chief Judge Sherri A. Lydon (No. 3:26-cv-00543); a case-reassignment entry was docketed on Dec 22, 2026.",
     inEffect: true,
     inEffectNote: "No ruling on NetChoice's preliminary-injunction motion (fully briefed April 20, 2026), so the law applies while the case proceeds; a hearing is set for Jan 22, 2027.",
-    notes: "Enacted February 6, 2026; effective immediately. South Carolina became the fifth US state to enact an AADC. Annual independent third-party audit requirement is more demanding than most peer laws.",
-    primary: { title: "S.431 — SC Legislature", url: "https://www.scstatehouse.gov/sess126_2025-2026/prever/3431_20260114.htm", host: "scstatehouse.gov" }
+    notes: "Enacted February 6, 2026; effective immediately. South Carolina became the fifth US state to enact an AADC. Annual independent third-party audit requirement is more demanding than most peer laws. Correction (Dec 22, 2026): this card previously cited the bill as S.431; the act is H.3431 (Act No. 96 of 2026). See the separate H.4591 entry for South Carolina's second social media law.",
+    primary: { title: "H.3431 — SC Legislature", url: "https://www.scstatehouse.gov/sess126_2025-2026/prever/3431_20260114.htm", host: "scstatehouse.gov" }
+  },
+  {
+    country: "🇺🇸 US — South Carolina (SHASM)", region: "Americas",
+    initiative: "H.4591 — Stop Harm from Addictive Social Media (SHASM) Act",
+    coverageTrigger: "Size threshold — $1B+ annual worldwide ad revenue",
+    summary: "Requires covered platforms to estimate users' ages after 25 and 50 hours of use and to obtain verifiable parental consent before creating or keeping accounts for under-16s. Under-16 accounts default to the most private settings and may not be shown infinite scroll, profile-based feeds, autoplay, push notifications, engagement metrics, usage awards or profile-based ads. Accounts held continuously for seven years are exempt from age estimation.",
+    minAge: 16, regType: "mixed", regTypeLabel: "Age verification + parental consent",
+    status: "passed", statusLabel: "Passed",
+    year: "2026 (signed May 19; in force Jan 1, 2027)", yearSort: 2026,
+    enforcement: "SC Attorney General + private right of action",
+    penalties: "Greater of $10,000 or actual damages for reckless or knowing violations; punitive damages possible for a pattern of conduct",
+    litigation: "active", litigationLabel: "Active",
+    litigationDetail: "NetChoice v. Wilson, No. 3:26-cv-06422 (D.S.C.) — filed Dec 17, 2026 on First Amendment grounds; assigned to Judge Sherri A. Lydon, with a reassignment entry dated Dec 22, 2026. The docket shows no preliminary-injunction motion or ruling as of Dec 22, 2026.",
+    inEffect: true,
+    inEffectNote: "Scheduled to take effect Jan 1, 2027. The docket in NetChoice's lawsuit (filed Dec 17, 2026) shows no order blocking the law as of Dec 22, 2026.",
+    notes: "Lead sponsor Rep. Brandon Guffey (R). Passed the House 114–0 (Mar 31, 2026) and the Senate 42–1 (May 14, 2026); the House concurred 115–0. Signed May 19, 2026 as Act No. 237. Separate from the Age-Appropriate Design Code (H.3431), which NetChoice is challenging in another case.",
+    primary: { title: "H.4591 — Stop Harm from Addictive Social Media (Act No. 237 of 2026) — South Carolina Legislature", url: "https://www.scstatehouse.gov/sess126_2025-2026/bills/4591.htm", host: "scstatehouse.gov" }
   },
   {
     country: "🇺🇸 US — Illinois", region: "Americas",
@@ -2563,7 +2614,7 @@ const PLATFORM_IMPACT = {
     regulatorSource: { label: "DICT — Social Media Policy 2025", url: "https://www.ict.gov.pg/wp-content/uploads/2025/10/Social-Media-Policy-2025-Final-Verson.pdf" }
   },
   "🇺🇸 US — South Carolina": {
-    definition: "'Online services likely to be accessed by children' under South Carolina's Age-Appropriate Design Code (S.431). Modeled on the UK AADC — scope is determined by whether a service is reasonably likely to be accessed by minors, with no minimum user-count threshold. Services with negligible child audiences or whose primary purpose is professional B2B communication may fall outside scope.",
+    definition: "'Online services likely to be accessed by children' under South Carolina's Age-Appropriate Design Code (H.3431). Modeled on the UK AADC — scope is determined by whether a service is reasonably likely to be accessed by minors, with no minimum user-count threshold. Services with negligible child audiences or whose primary purpose is professional B2B communication may fall outside scope.",
     reqs: [
       "Exercise a duty of care toward minor users and document how design choices affect child safety",
       "Commission and publish an annual independent third-party compliance audit",
@@ -2573,8 +2624,8 @@ const PLATFORM_IMPACT = {
       "Allow minors (and parents) to opt out of personalized recommendation systems",
       "Apply default highest-privacy settings for accounts identified as belonging to minors",
     ],
-    sourceNote: "S.431 enacted February 6, 2026; immediately effective. Enforcement by SC AG; private right of action available via SC Unfair Trade Practices Act.",
-    regulatorSource: { label: "SC Legislature — S.431", url: "https://www.scstatehouse.gov/sess126_2025-2026/prever/3431_20260114.htm" }
+    sourceNote: "H.3431 enacted February 6, 2026; immediately effective. Enforcement by SC AG; private right of action available via SC Unfair Trade Practices Act.",
+    regulatorSource: { label: "SC Legislature — H.3431", url: "https://www.scstatehouse.gov/sess126_2025-2026/prever/3431_20260114.htm" }
   },
   "🇺🇸 US — Maryland": {
     definition: "Any 'online product, service, or feature' reasonably likely to be accessed by children under 18, covered under the Age-Appropriate Design Code Act (HB 603, the \"Maryland Kids Code\"). Modeled on the UK AADC — scope turns on likely child audience, not a minimum user-count threshold. Builds on, and applies alongside, the broader Maryland Online Data Privacy Act.",
@@ -2617,12 +2668,15 @@ const PLATFORM_IMPACT = {
 };
 
 const MILESTONES = [
+  { date: "2026-12-17", flag: "🇺🇸", label: "<strong>US (South Carolina)</strong> — NetChoice sues over the SHASM Act, H.4591 (<em>NetChoice v. Wilson</em>)" },
+  { date: "2027-01-01", flag: "🇺🇸", label: "<strong>US (South Carolina)</strong> — SHASM Act (H.4591) takes effect: age estimation and parental consent for under-16s" },
+  { date: "2027-01-01", flag: "🇺🇸", label: "<strong>US (New York)</strong> — Social media warning-label law (S4505, as amended) takes effect" },
   { date: "2026-12-21", flag: "🇮🇹", label: "<strong>Italy</strong> — Law 234/2026 published, converting Decree-Law 190/2026: own social media accounts from age 15, parent-linked accounts from 13; applies only after the EU notification procedure" },
   { date: "2026-12-21", flag: "🇫🇮", label: "<strong>Finland</strong> — Working group reports on protecting children from social media harms; decision on a national age limit left to the next government" },
   { date: "2026-12-18", flag: "🇳🇴", label: "<strong>Norway</strong> — Government submits the under-16 age-limit bill (Prop. 40 L) to the Storting" },
   { date: "2027-07-01", flag: "🇳🇴", label: "<strong>Norway</strong> — Target start date for the under-16 age limit, if the Storting adopts it" },
   { date: "2026-12-17", flag: "🇺🇸", label: "<strong>US (Massachusetts)</strong> — Gov. Healey signs S 3315: under-14 account ban on covered platforms and school-day phone ban" },
-  { date: "2028-01-01", flag: "🇺🇸", label: "<strong>US (Massachusetts)</strong> — Social media provisions of S 3315 take effect (reported)" },
+  { date: "2028-01-01", flag: "🇺🇸", label: "<strong>US (Massachusetts)</strong> — Social media provisions of S 3315 take effect" },
   { date: "2026-12-17", flag: "🇪🇺", label: "<strong>EU</strong> — Commission fines TikTok €1.91 billion under the DSA over design features and risks to users, including minors" },
   { date: "2027-05-31", flag: "🇪🇺", label: "<strong>EU</strong> — Deadline for TikTok's action plan under the Commission's DSA decision (end of May)" },
   { date: "2026-12-17", flag: "🇫🇷", label: "<strong>France</strong> — New under-15 social media bill presented to the Council of Ministers and filed in the National Assembly" },
@@ -2639,7 +2693,7 @@ const MILESTONES = [
   { date: "2026-11-27", flag: "🇳🇿", label: "<strong>New Zealand</strong> — Official general election results declared: National, ACT and NZ First hold 65 of 130 seats; status of the government's under-16 bill after the election not yet reported" },
   { date: "2026-10-21", flag: "🇱🇹", label: "<strong>Lithuania</strong> — Government recommends that the Seimas not consider MP Daiva Ulbinaitė's under-16 'digital adulthood' bill, citing overlap with the DSA and the proposed EU KIDS Act" },
   { date: "2026-12-14", flag: "🇺🇸", label: "<strong>US (California)</strong> — Judge George Wu tentatively denies NetChoice's motion to block the AB 56 social media warning-label law at a hearing (reported; tentative ruling)" },
-  { date: "2026-12-17", flag: "🇺🇸", label: "<strong>US (California)</strong> — Judge Edward J. Davila hears preliminary-injunction motions against AB 1709; no ruling reported as of Dec 18" },
+  { date: "2026-12-17", flag: "🇺🇸", label: "<strong>US (California)</strong> — Judge Edward J. Davila hears the Meta, Google and TikTok preliminary-injunction motions against AB 1709 and takes them under submission" },
   { date: "2026-12-10", flag: "🇺🇸", label: "<strong>US (Massachusetts)</strong> — Senate and House approve conference report S 3315 (school-day phone ban; under-14 account ban on high-use platforms) and send it to Gov. Healey" },
   { date: "2026-12-09", flag: "🇧🇷", label: "<strong>Brazil</strong> — ANPD publishes final age-assurance guidance under the ECA Digital; enforcement of age-assurance obligations from March 18, 2027" },
   { date: "2027-03-18", flag: "🇧🇷", label: "<strong>Brazil</strong> — ANPD begins enforcing ECA Digital age-assurance obligations" },
@@ -2777,7 +2831,7 @@ const MILESTONES = [
   { date: "2026-03-24", flag: "🇺🇸", label: "<strong>US (New Mexico)</strong> — Jury awards $375M against Meta in child safety / unfair practices trial (Phase 1)" },
   { date: "2026-04-20", flag: "🇺🇸", label: "<strong>US (Arkansas)</strong> — Court enjoins Act 900 'segregate-and-suppress' social media law on First Amendment grounds (NetChoice v. Griffin)" },
   { date: "2026-04-29", flag: "🇺🇸", label: "<strong>US (Minnesota)</strong> — NetChoice files First Amendment lawsuit against social media health warning labels law" },
-  { date: "2026-02-06", flag: "🇺🇸", label: "<strong>US (South Carolina)</strong> — South Carolina enacts its Age-Appropriate Design Code (S.431), effective immediately: duty of care for minors, annual independent third-party public audits, prohibition on dark patterns and targeted advertising to minors, data minimization, AG enforcement — the fifth US state to enact an AADC" },
+  { date: "2026-02-06", flag: "🇺🇸", label: "<strong>US (South Carolina)</strong> — South Carolina enacts its Age-Appropriate Design Code (H.3431), effective immediately: duty of care for minors, annual independent third-party public audits, prohibition on dark patterns and targeted advertising to minors, data minimization, AG enforcement — the fifth US state to enact an AADC" },
   { date: "2026-02-27", flag: "🇺🇸", label: "<strong>US (Virginia)</strong> — E.D. Va. grants NetChoice preliminary injunction; law halted pending 4th Circuit appeal" },
   { date: "2026-05-04", flag: "🇺🇸", label: "<strong>US (New Mexico)</strong> — Phase 2 bench trial begins; AG seeks $3.7B public-nuisance remedy + algorithmic design controls on Meta" },
   { date: "2026-05-12", flag: "🇺🇸", label: "<strong>US (Federal / KOSA)</strong> — Senate Commerce Committee Chair Ted Cruz pledges to advance KOSA out of committee at Capitol Hill rally" },
